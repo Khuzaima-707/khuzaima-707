@@ -94,13 +94,19 @@ I'm **Khuzaima Ali Warsi**, a Frontend Developer focused on building modern, res
 ### 🚀 Building modern websites with clean code & great UI. -->
 
 
+
+
 <div align="center">
 
 # Hi 👋, I'm Khuzaima Ali Warsi
 
-### Full Stack Developer
+### Full Stack Developer | MERN Stack Developer
 
 <img src="https://komarev.com/ghpvc/?username=khuzaima-707&label=Visitors&color=00A8FF&style=flat" alt="Profile Views" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,mui,nodejs,express,mongodb,firebase,supabase,git,github,postman&perline=9" alt="Tech Stack" />
 
 </div>
 
@@ -108,44 +114,79 @@ I'm **Khuzaima Ali Warsi**, a Frontend Developer focused on building modern, res
 
 ## 👨‍💻 About Me
 
-- 🚀 Full Stack Developer passionate about building modern web applications.
-- 💻 Interested in frontend and backend development.
-- 🌱 Always learning new technologies.
-- 🛠️ Focused on writing clean and scalable code.
-- 🎯 Building professional software solutions.
-- 📫 Email: khuzaimaaliwarsi@gmail.com
+I'm Khuzaima Ali Warsi, a passionate Full Stack Developer who loves building modern, responsive, and scalable web applications.
+
+- 🚀 Full Stack Developer with a passion for web development.
+- 💻 Experienced in frontend and backend development.
+- 🌱 Always learning and exploring new technologies.
+- 🛠️ Interested in building real-world software solutions.
+- ⚡ Focused on clean code and performance.
+- 🎯 Goal: Becoming an expert Full Stack Software Engineer.
+- 📫 Email: **khuzaimaaliwarsi@gmail.com**
 
 ---
 
-## 🛠️ My Skills
+## 💻 Technical Skills
 
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Next.js
-- Redux
-- Tailwind CSS
-- Bootstrap
-- Node.js
-- Express.js
+**Frontend Development**
+- HTML5, CSS3, JavaScript, TypeScript
+- React.js, Next.js
+- Redux, Context API
+- Tailwind CSS, Bootstrap, Material UI
+
+**Backend Development**
+- Node.js, Express.js
+- REST APIs
+- JWT Authentication
+- Socket.io
+
+**Database & Cloud**
 - MongoDB
 - Firebase
 - Supabase
+
+**Tools**
 - Git & GitHub
-- TypeScript
-- Socket.io
 - Postman
+- VS Code
 
 ---
 
-## 🚀 What I'm Working On
+## 🚀 What I Build
 
-- Full Stack Web Applications
-- Management Systems
-- REST APIs
-- Modern UI/UX
-- Scalable Backend Systems
+- Business Management Systems
+- HRMS & ERP Systems
+- POS Software
+- Admin Dashboards
+- RESTful APIs
+- Responsive Websites
+- Full Stack Applications
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=khuzaima-707&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khuzaima-707&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=khuzaima-707&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📫 Contact Me
+
+<div align="center">
+
+**Email:** khuzaimaaliwarsi@gmail.com
+
+</div>
 
 ---
 
@@ -153,6 +194,8 @@ I'm **Khuzaima Ali Warsi**, a Frontend Developer focused on building modern, res
 
 ### 💙 Thanks for visiting my profile!
 
-**Let's build something amazing together.**
+**Code. Create. Innovate. Repeat.**
 
 </div>
+
+
