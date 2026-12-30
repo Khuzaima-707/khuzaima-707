@@ -93,46 +93,66 @@ I'm **Khuzaima Ali Warsi**, a Frontend Developer focused on building modern, res
 
 ### 🚀 Building modern websites with clean code & great UI. -->
 
-<div align="center" style="background-color:#f5f5f5; padding: 25px; border-radius: 5px;">
-<h1>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=50&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B,+I'm+Huzaifa+Warsi;Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js" alt="Typing SVG" />
-</h1>
-<h3 style="font-size:20px;">
-A Full Stack Developer<br/>
-</h3>
-<p>
-  <img src="https://komarev.com/ghpvc/?username=HuzaifaAliWarsi&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux,tailwind,bootstrap,mui,nodejs,express,mongodb,firebase,supabase,git,typescript,socketio,cloudinary,postman&perline=12" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lucide_React-00B4D8?style=for-the-badge&logo=lucide&logoColor=white" />
-  <img src="https://img.shields.io/badge/EJS-8B0000?style=for-the-badge&logo=ejs&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white" />
-  <img src="https://img.shields.io/badge/Thunder_Client-FF6C37?style=for-the-badge&logo=thunderclient&logoColor=white" />
-</p>
-![snake gif](https://github.com/saadaijazattari/saadaijazattari/blob/output/github-snake.svg)
-### 🔗 Portfolio
-<p align="center">
-  <a href="https://www.linkedin.com/in/huzaifa-ali-warsi-0913733a8">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=appveyor" alt="Portfolio"/>
-  </a>
-</p>
----
-### 👨‍💻 About Me
-- 🚀 **Full-Stack Developer** with a passion for building intelligent, data-driven web applications.
-- 🛠️ Recently engineered an **AI-powered Clinic Management Tool** to streamline healthcare workflows and patient data management.
-- ⚡ Currently diving deep into **Next.js** to master Server-Side Rendering (SSR) and building high-performance full-stack apps.
-- 🧠 Avid reader of **Tech Blogs**; I love staying updated with the latest trends in Web Architecture and AI integration.
-- 💡 Focus: Writing clean, scalable code and bridging the gap between **User Experience (UX)** and **Backend Logic**.
-- 💬 Ask me about: **React, AI Integration, or Frontend-to-Backend transitions.**
-- 📫 Let's connect! You can reach me at: [huzaifawarsi2006@gmail.com]
+
+<div align="center">
+
+# Hi 👋, I'm Khuzaima Ali Warsi
+
+### Full Stack Developer
+
+<img src="https://komarev.com/ghpvc/?username=khuzaima-707&label=Visitors&color=00A8FF&style=flat" alt="Profile Views" />
+
 </div>
- mera github ko professtional karo axha sa 10x pro ho
 
+---
 
-</div> -->
+## 👨‍💻 About Me
+
+- 🚀 Full Stack Developer passionate about building modern web applications.
+- 💻 Interested in frontend and backend development.
+- 🌱 Always learning new technologies.
+- 🛠️ Focused on writing clean and scalable code.
+- 🎯 Building professional software solutions.
+- 📫 Email: khuzaimaaliwarsi@gmail.com
+
+---
+
+## 🛠️ My Skills
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Next.js
+- Redux
+- Tailwind CSS
+- Bootstrap
+- Node.js
+- Express.js
+- MongoDB
+- Firebase
+- Supabase
+- Git & GitHub
+- TypeScript
+- Socket.io
+- Postman
+
+---
+
+## 🚀 What I'm Working On
+
+- Full Stack Web Applications
+- Management Systems
+- REST APIs
+- Modern UI/UX
+- Scalable Backend Systems
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+**Let's build something amazing together.**
+
+</div>
