@@ -247,6 +247,7 @@ I'm Khuzaima Ali Warsi, a passionate Full Stack Developer who enjoys creating mo
 
 ### Database & Cloud
 
+- PostgreSQL
 - MongoDB
 - Firebase
 - Supabase
