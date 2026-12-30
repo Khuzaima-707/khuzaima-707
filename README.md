@@ -190,12 +190,9 @@ I'm Khuzaima Ali Warsi, a passionate Full Stack Developer who loves building mod
 
 --- -->
 
-
 <div align="center">
 
-<h1>Hi 👋, I'm Khuzaima Ali Warsi</h1>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;MERN+Stack+Developer;React+%7C+Next.js+%7C+Node.js;Building+Modern+Software+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&deleteSpeed=50&color=00A8FF&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B+I'm+Khuzaima+Ali+Warsi;Full+Stack+Developer;MERN+Stack+Developer;React+%7C+Next.js+%7C+Node.js;Building+Modern+Software+Solutions" alt="Typing SVG" />
 
 <br/>
 
@@ -204,8 +201,6 @@ I'm Khuzaima Ali Warsi, a passionate Full Stack Developer who loves building mod
 <br/><br/>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,mui,nodejs,express,mongodb,firebase,supabase,git,github,postman&perline=9" alt="Tech Stack" />
-
-<br/>
 
 </div>
 
@@ -315,15 +310,6 @@ I'm Khuzaima Ali Warsi, a passionate Full Stack Developer who enjoys creating mo
 </div>
 
 ---
-
-<div align="center">
-
-### 💙 Thanks for visiting my profile!
-
-**Code | Build | Innovate | Repeat**
-
-</div>
-
 
 <div align="center">
 
